@@ -1,0 +1,16 @@
+# Dependencies & build outputs
+node_modules/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Large PDF hosted on GitHub Releases (v1.0.0) instead of git history
+docs/thesis.pdf
+
+# Scratch & OS files
+.DS_Store
+Thumbs.db
+js_parity_dump.json

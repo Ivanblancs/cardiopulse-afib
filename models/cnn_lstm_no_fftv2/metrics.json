@@ -1,0 +1,16 @@
+{
+  "accuracy": 0.9791078486730661,
+  "precision_weighted": 0.9803541900601959,
+  "recall_weighted": 0.9791078486730661,
+  "f1_weighted": 0.9796333583288406,
+  "auc_weighted": 0.9886067151647844,
+  "specificity_macro": 0.9752607975206654,
+  "training_time_total_sec": 281.35436177253723,
+  "epoch_time_sec_mean": 5.62485981464386,
+  "epoch_time_sec_std": 0.6310488393392122,
+  "epochs_run": 50,
+  "seed": 42,
+  "data_type": "no_fftv2",
+  "model_name": "cnn_lstm",
+  "train_batch_size": 16
+}

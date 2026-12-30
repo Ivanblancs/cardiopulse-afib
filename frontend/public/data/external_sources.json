@@ -1,0 +1,82 @@
+{
+  "databases": [
+    {
+      "id": "ptbxl",
+      "name": "PTB-XL, a Large Publicly Available Electrocardiography Dataset (v1.0.3)",
+      "badge": "Primary Thesis Dataset",
+      "leads": "12-lead (includes II & V1)",
+      "fs": "100 Hz & 500 Hz \u00b7 10s",
+      "format": "WFDB (.dat + .hea)",
+      "url": "https://physionet.org/content/ptb-xl/1.0.3/",
+      "files_url": "https://physionet.org/files/ptb-xl/1.0.3/records100/00000/",
+      "doi": "https://doi.org/10.13026/kfzx-aw45",
+      "description": "21,799 clinical 12-lead ECG recordings from 18,869 patients, annotated by cardiologists (NORM, AFIB, AFLT, etc.). Directly matches this thesis's training format.",
+      "citation": "Wagner, P., Strodthoff, N., Bousseljot, R.-D., Kreiseler, D., Lunze, F. I., Samek, W., & Schaeffter, T. (2020). PTB-XL, a large publicly available electrocardiography dataset. Scientific Data, 7, 154. https://doi.org/10.1038/s41597-020-0495-6"
+    },
+    {
+      "id": "mitdb",
+      "name": "MIT-BIH Arrhythmia Database (mitdb v1.0.0)",
+      "badge": "Arrhythmia Benchmark",
+      "leads": "2-lead (MLII + V1 / V5)",
+      "fs": "360 Hz \u00b7 30 min (auto-sliced to 10s)",
+      "format": "WFDB (.dat + .hea)",
+      "url": "https://physionet.org/content/mitdb/1.0.0/",
+      "files_url": "https://physionet.org/files/mitdb/1.0.0/",
+      "doi": "https://doi.org/10.13026/C2F305",
+      "description": "48 half-hour ambulatory two-channel ECG recordings. Try records 100 (Normal), 201 (AFIB), or 202 (AFIB/AFLT) \u2014 MLII is auto-mapped to Lead II and resampled to 100 Hz.",
+      "citation": "Moody, G. B., & Mark, R. G. (2001). The impact of the MIT-BIH Arrhythmia Database. IEEE Engineering in Medicine and Biology Magazine, 20(3), 45\u201350. https://doi.org/10.1109/51.932724"
+    },
+    {
+      "id": "afdb",
+      "name": "MIT-BIH Atrial Fibrillation Database (afdb v1.0.0)",
+      "badge": "AFIB Focused",
+      "leads": "2-lead (ECG1 + ECG2)",
+      "fs": "250 Hz \u00b7 10 hr (auto-sliced to 10s)",
+      "format": "WFDB (.dat + .hea)",
+      "url": "https://physionet.org/content/afdb/1.0.0/",
+      "files_url": "https://physionet.org/files/afdb/1.0.0/",
+      "doi": "https://doi.org/10.13026/C2MW2D",
+      "description": "25 long-term human ECG recordings of subjects with mostly paroxysmal atrial fibrillation. Great for testing out-of-distribution AFIB generalization.",
+      "citation": "Moody, G. B., & Mark, R. G. (1983). A new method for detecting atrial fibrillation using R-R intervals. Computers in Cardiology, 10, 227\u2013230. PhysioNet: https://doi.org/10.13026/C2MW2D"
+    },
+    {
+      "id": "nsrdb",
+      "name": "MIT-BIH Normal Sinus Rhythm Database (nsrdb v1.0.0)",
+      "badge": "Normal Baseline",
+      "leads": "2-lead (ECG1 + ECG2)",
+      "fs": "128 Hz \u00b7 Long-term (auto-sliced to 10s)",
+      "format": "WFDB (.dat + .hea)",
+      "url": "https://physionet.org/content/nsrdb/1.0.0/",
+      "files_url": "https://physionet.org/files/nsrdb/1.0.0/",
+      "doi": "https://doi.org/10.13026/C2NK5R",
+      "description": "18 long-term ECG recordings from subjects with no significant arrhythmias \u2014 ideal for verifying low false-positive rates on normal sinus rhythms.",
+      "citation": "Goldberger, A. L., Amaral, L. A. N., Glass, L., Hausdorff, J. M., Ivanov, P. Ch., Mark, R. G., Mietus, J. E., Moody, G. B., Peng, C.-K., & Stanley, H. E. (2000). PhysioBank, PhysioToolkit, and PhysioNet. Circulation, 101(23), e215\u2013e220. https://doi.org/10.13026/C2NK5R"
+    },
+    {
+      "id": "ptbdb",
+      "name": "PTB Diagnostic ECG Database (ptbdb v1.0.0)",
+      "badge": "High-Res 12-Lead",
+      "leads": "15-lead (includes II & V1)",
+      "fs": "1,000 Hz (auto-resampled to 100 Hz)",
+      "format": "WFDB (.dat + .hea)",
+      "url": "https://physionet.org/content/ptbdb/1.0.0/",
+      "files_url": "https://physionet.org/files/ptbdb/1.0.0/",
+      "doi": "https://doi.org/10.13026/C28C71",
+      "description": "549 high-resolution 15-lead ECG records from 290 subjects collected at the Physikalisch-Technische Bundesanstalt (healthy controls and diverse cardiac conditions).",
+      "citation": "Bousseljot, R., Kreiseler, D., & Schnabel, A. (1995). Nutzung der EKG-Signaldatenbank CARDIODAT der PTB \u00fcber das Internet. Biomedizinische Technik, 40(s1), 317\u2013318. https://doi.org/10.13026/C28C71"
+    },
+    {
+      "id": "physionet_main",
+      "name": "PhysioNet WFDB Open-Access Repository",
+      "badge": "Platform Citation",
+      "leads": "Multi-lead / Single-lead",
+      "fs": "Various (auto-resampled to 100 Hz)",
+      "format": "WFDB (.dat + .hea)",
+      "url": "https://physionet.org/about/database/",
+      "files_url": "https://physionet.org/content/?topic=ecg",
+      "doi": "https://doi.org/10.1161/01.CIR.101.23.e215",
+      "description": "The primary open-access research repository hosting hundreds of peer-reviewed clinical ECG databases in standard WFDB (.dat + .hea) format.",
+      "citation": "Goldberger, A. L., Amaral, L. A. N., Glass, L., Hausdorff, J. M., Ivanov, P. Ch., Mark, R. G., Mietus, J. E., Moody, G. B., Peng, C.-K., & Stanley, H. E. (2000). PhysioBank, PhysioToolkit, and PhysioNet: Components of a new research resource for complex physiologic signals. Circulation, 101(23), e215\u2013e220."
+    }
+  ]
+}
